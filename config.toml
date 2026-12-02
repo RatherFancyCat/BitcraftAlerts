@@ -1,0 +1,28 @@
+# BitCraft Alerts settings. Easiest to change from the app: right-click > Settings.
+
+# Your character names (exact spelling), or entity ids. Changing these needs a restart.
+players = ["RatherFancyCat"]
+
+# Notify when stamina / food fall to or below each of these percentages. [] turns it off.
+stamina_alerts = [0, 25]
+food_alerts = []
+
+# Notify when your character stops working for this many seconds. 0 turns it off.
+idle_alert_seconds = 10
+
+# Notify when a station craft you started reaches 100% / when all your passive crafts in a building finish.
+craft_done = true
+passive_craft_done = true
+
+# Notify when the job you're doing is finished: resource used up, building built, terraforming done.
+job_done = true
+
+# What the window shows.
+show_job = true
+show_crafts = true
+show_passive = true
+show_buffs = true
+show_food = true
+
+# How many recent alerts to list at the bottom of the window (0 hides the list, max 50).
+history_lines = 2
