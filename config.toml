@@ -1,7 +1,7 @@
 # BitCraft Alerts settings. Easiest to change from the app: right-click > Settings.
 
 # Your character names (exact spelling), or entity ids. Changing these needs a restart.
-players = ["RatherFancyCat"]
+players = [""]
 
 # Notify when stamina / food fall to or below each of these percentages. [] turns it off.
 stamina_alerts = [0, 25]
